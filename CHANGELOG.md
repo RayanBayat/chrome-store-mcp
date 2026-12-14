@@ -28,6 +28,16 @@ The first version.
 - Command line: `login [--write] <client.json>`, `logout [--write]`, `--help`, `--version`.
 - 67 automated tests; each safety guard was shown to fail its test when deliberately broken.
 
+### Maintenance, 2026-12-14
+
+- Updated eslint, globals, prettier and typescript-eslint to their latest versions, and `@types/node` to 22.20.8
+  (the latest 22.x; it stays on 22 because Node.js 22 is the oldest supported line).
+- Removed the `minimatch` override: ESLint and typescript-eslint now depend on a fixed minimatch themselves.
+- Updated `cross-spawn` in the lockfile to 7.1.2 to fix a reported vulnerability. `npm audit` reports 0.
+- The Google API description changed no methods since the last snapshot.
+- Not done: the MCP specification changelog and Google's Chrome Web Store API docs could not be read from the
+  automated environment, so the manual part of the review is still open.
+
 ### Not yet done
 
 - It has not been run against Google's live API or a real store item.
