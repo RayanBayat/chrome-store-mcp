@@ -35,8 +35,9 @@ The first version.
 - Removed the `minimatch` override: ESLint and typescript-eslint now depend on a fixed minimatch themselves.
 - Updated `cross-spawn` in the lockfile to 7.1.2 to fix a reported vulnerability. `npm audit` reports 0.
 - The Google API description changed no methods since the last snapshot.
-- Not done: the MCP specification changelog and Google's Chrome Web Store API docs could not be read from the
-  automated environment, so the manual part of the review is still open.
+- Read by hand on 2026-12-14: Google's Chrome Web Store API pages list the same nine v2 methods this server uses
+  and announce no deprecation. The newest MCP specification version listed is 2026-07-28.
+- Recorded the review: `LAST_REVIEWED` is 2026-12-14 and the API snapshot is revision 20261213.
 
 ### Not yet done
 
