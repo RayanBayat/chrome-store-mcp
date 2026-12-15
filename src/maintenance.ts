@@ -4,10 +4,10 @@
  *
  * While the review is overdue, every tool result ends with a reminder, so whoever uses the server notices.
  */
-export const LAST_REVIEWED = '2026-11-03';
+export const LAST_REVIEWED = '2026-12-14';
 export const REVIEW_INTERVAL_DAYS = 30;
 /** The `revision` of Google's API description that maintenance/api-surface.json was taken from. */
-export const API_REVISION = '20261101';
+export const API_REVISION = '20261213';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 

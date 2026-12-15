@@ -69,15 +69,15 @@ The rule: **every package is on its latest version**, unless there is a written 
 1. `npm run verify` passes (lint, format, typecheck, tests, build).
 2. If you changed a safety guard, show that its test fails when the guard is removed (see `CONTRIBUTING.md`).
 3. `npm run maintenance -- --record`: saves today as `LAST_REVIEWED`, and Google's live API description as the new
-   snapshot. Run `npm test` again: it fails if a new API method still has no tool.
+   snapshot. Then run `npm run format`: the snapshot is saved in a layout that the format check does not accept.
+   Run `npm test` again: it fails if a new API method still has no tool.
 4. Add a line to `CHANGELOG.md`, commit as `chore: maintenance review YYYY-MM-DD`, and close the maintenance issue.
 
-## Current holds (2026-11-03)
+## Current holds (2026-12-14)
 
 These live in `maintenance/held-back.json`; this table is for reading.
 
-| What                 | Held at | Latest | Why                                                                             |
-| -------------------- | ------- | ------ | ------------------------------------------------------------------------------- |
-| typescript           | 6.0.3   | 7.0.2  | typescript-eslint 8.72.1 supports TypeScript < 6.1.0                            |
-| @types/node          | 22.20.5 | 26.6.6 | matches the oldest supported Node.js (22)                                       |
-| minimatch (override) | 11.0.4  | 11.0.4 | ESLint and typescript-eslint still depend on minimatch 10 (GHSA-g3hv-75wg-m249) |
+| What        | Held at | Latest  | Why                                                  |
+| ----------- | ------- | ------- | ---------------------------------------------------- |
+| typescript  | 6.0.3   | 7.0.2   | typescript-eslint 8.76.0 supports TypeScript < 6.1.0 |
+| @types/node | 22.20.8 | 26.6.12 | matches the oldest supported Node.js (22)            |
