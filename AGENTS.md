@@ -43,6 +43,22 @@ npm start                 # run the server from source (Node 22.18+ runs TypeScr
    own reasoning.
 8. **Ask before** publishing a release, changing the confirmation defaults, or adding a permission scope.
 
+## Issues and the issue watcher
+
+Issues opened by the maintainer are picked up by an automated agent (an AI that runs as a scheduled task). It opens one
+pull request per issue and never merges: every pull request is read and merged on the maintainer's side.
+
+| Label           | Meaning                                                                      |
+| --------------- | ---------------------------------------------------------------------------- |
+| `agent:working` | The agent is working on it now                                               |
+| `agent:pr-open` | A pull request for it is open (it says "Fixes #N")                           |
+| `needs-owner`   | The agent asked numbered questions in a comment and waits for the maintainer |
+| `agent:go`      | The maintainer answered: start again                                         |
+
+- Only the maintainer's own issues are picked up. Issues from other people are read by the maintainer, as before.
+- The agent follows this file. The choices under "Ask before" in the rules stay with the maintainer: for those it asks
+  with `needs-owner` and builds nothing.
+
 ## Layout
 
 ```
