@@ -39,6 +39,14 @@ The first version.
   and announce no deprecation. The newest MCP specification version listed is 2026-07-28.
 - Recorded the review: `LAST_REVIEWED` is 2026-12-14 and the API snapshot is revision 20261213.
 
+### Maintenance, 2027-01-01 (partly done)
+
+- Updated `@modelcontextprotocol/sdk` to 1.32.3, `globals` to 17.15.1 and `typescript-eslint` to 8.79.0.
+- Ran `npm audit fix`: the three advisories in indirect packages are gone (0 left).
+- TypeScript stays on 6.0.3. typescript-eslint 8.79.0 still supports only TypeScript below 6.1.0. The latest TypeScript is 7.1.2.
+- Google API: no method added, removed or changed (snapshot 20261213, live 20261216). The review date and snapshot are not recorded yet.
+- Not done: the MCP specification changelog and Google's API docs could not be read from this environment.
+
 ### Not yet done
 
 - It has not been run against Google's live API or a real store item.
