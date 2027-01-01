@@ -73,11 +73,11 @@ The rule: **every package is on its latest version**, unless there is a written 
    Run `npm test` again: it fails if a new API method still has no tool.
 4. Add a line to `CHANGELOG.md`, commit as `chore: maintenance review YYYY-MM-DD`, and close the maintenance issue.
 
-## Current holds (2026-12-14)
+## Current holds (2027-01-01)
 
 These live in `maintenance/held-back.json`; this table is for reading.
 
 | What        | Held at | Latest  | Why                                                  |
 | ----------- | ------- | ------- | ---------------------------------------------------- |
-| typescript  | 6.0.3   | 7.0.2   | typescript-eslint 8.76.0 supports TypeScript < 6.1.0 |
+| typescript  | 6.0.3   | 7.1.2   | typescript-eslint 8.79.0 supports TypeScript < 6.1.0 |
 | @types/node | 22.20.8 | 26.6.12 | matches the oldest supported Node.js (22)            |

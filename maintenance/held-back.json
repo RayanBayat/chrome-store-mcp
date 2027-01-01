@@ -3,8 +3,8 @@
   "packages": {
     "typescript": {
       "heldAt": "6.0.3",
-      "latestSeen": "7.0.2",
-      "reason": "typescript-eslint 8.76.0 (the TypeScript linter) supports TypeScript >=4.8.4 <6.1.0. Move to 7 when typescript-eslint supports it.",
+      "latestSeen": "7.1.2",
+      "reason": "typescript-eslint 8.79.0 (the TypeScript linter) supports TypeScript >=4.8.4 <6.1.0. Move to 7 when typescript-eslint supports it.",
       "since": "2026-11-03"
     },
     "@types/node": {
